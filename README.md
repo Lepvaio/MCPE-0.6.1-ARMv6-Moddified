@@ -22,6 +22,7 @@ The project currently includes or has work started on several modifications:
 * Custom skin support.
 * Improved chat system.
 * Chat history saving.
+* Experimental USB OTG support
 * Multiplayer server list.
 * Add and edit server entries.
 * Support for Other Languages.
