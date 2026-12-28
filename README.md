@@ -1,5 +1,5 @@
-# MCPE-0.6.1-ARMv6-Moddified
-MCPE-061-ARMv6-Moddified
+# Minecraft 0.6.1 ARMv6 Moddified
+Minecraft 0.6.1 ARMv6 Moddified
 
 A modified version of Minecraft Pocket Edition 0.6.1 made for older Android devices, especially ARMv6 devices like the Samsung Galaxy Y GT-S5360.
 
