@@ -80,7 +80,7 @@ Current status
 
 This project is still in development.
 
-The current version is v0.23-alpha.
+The current version is v0.1.0-alpha.
 
 Things may break, some features may be incomplete, and performance can vary depending on the device. Since the Samsung Galaxy Y is a very old phone, performance and memory usage are important things to consider during development.
 
